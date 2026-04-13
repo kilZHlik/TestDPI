@@ -1,0 +1,5 @@
+{
+  "name": "TestDPI",
+  "description": "TestDPI is an unofficial UI-frontend for SpoofDPI on Android. It allows testing systems under DPI countermeasure conditions via VPN or Proxy.",
+  "requestFramePermissions": []
+}
